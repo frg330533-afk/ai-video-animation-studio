@@ -1,0 +1,41 @@
+{
+  "name": "ai-video-animation-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Agent Video Animation Studio integrating 16 curated open-source video, motion, 3D, skill, and rendering repositories",
+  "scripts": {
+    "studio": "remotion studio src/remotion/index.ts",
+    "render:remotion": "remotion render src/remotion/index.ts Showcase out/showcase-remotion.mp4",
+    "hyperframes:preview": "hyperframes preview src/hyperframes",
+    "hyperframes:render": "hyperframes render src/hyperframes --output out/showcase-hyperframes.mp4",
+    "huashu": "om",
+    "impeccable:detect": "impeccable detect src/",
+    "skills:list": "skills list",
+    "typecheck": "tsc --noEmit",
+    "setup": "bash scripts/setup.sh",
+    "doctor": "bash scripts/doctor.sh"
+  },
+  "dependencies": {
+    "@hyperframes/sdk": "^0.10.8",
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "gsap": "^3.15.1",
+    "huashu-motion": "^0.6.1",
+    "hyperframes": "^0.10.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "impeccable": "^4.13.0",
+    "playwright-core": "^1.65.2",
+    "typescript": "^5.8.3"
+  }
+}

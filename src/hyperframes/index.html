@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b0e14;
+        --ink: #f4f6fb;
+        --muted: #8b95a7;
+        --accent: #38bdf8;
+        --font-display: system-ui, -apple-system, sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+        color: var(--ink);
+        font-family: var(--font-display);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        text-align: center;
+      }
+      #eyebrow {
+        font-size: 24px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--accent);
+        opacity: 0;
+      }
+      #title {
+        font-size: 92px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        opacity: 0;
+      }
+      #subtitle {
+        font-size: 32px;
+        color: var(--muted);
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="5"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div id="eyebrow">HyperFrames + GSAP</div>
+      <h1 id="title" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        AI Video Animation Studio
+      </h1>
+      <p id="subtitle">HTML + GSAP + Three.js + FFmpeg</p>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo('#eyebrow', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power3.out' }, 0.2)
+        .fromTo('#title', { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: 'power4.out' }, 0.45)
+        .fromTo('#subtitle', { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'power2.out' }, 0.9);
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

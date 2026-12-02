@@ -1,0 +1,9 @@
+# Python dependencies for AI video skills & MCP tools
+# anything2explainer (pinned edge-tts for Microsoft word-boundary timing)
+edge-tts==7.2.8
+numpy
+pillow
+scipy
+
+# mcp-for-blender
+mcp-for-blender
