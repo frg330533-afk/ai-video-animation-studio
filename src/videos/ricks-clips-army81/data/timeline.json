@@ -1,0 +1,3762 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 44.5672,
+  "totalFrames": 1338,
+  "scenes": {
+    "hook": [
+      0.0,
+      6.5361
+    ],
+    "setting": [
+      6.5361,
+      13.2199
+    ],
+    "dread": [
+      13.2199,
+      17.4348
+    ],
+    "blueshift": [
+      17.4348,
+      22.4523
+    ],
+    "picnic": [
+      22.4523,
+      26.5346
+    ],
+    "counting": [
+      26.5346,
+      33.9037
+    ],
+    "reveal": [
+      33.9037,
+      37.9071
+    ],
+    "finale": [
+      37.9071,
+      44.5671875
+    ]
+  },
+  "cues": {
+    "t80Hook": 2.8723,
+    "t81Hook": 5.4389,
+    "tCannon": 14.7913,
+    "tWine": 25.1498,
+    "t79": 31.1615,
+    "t80Count": 31.9369,
+    "t81Boom": 32.9462,
+    "tAustrian": 35.43,
+    "tStamp": 39.805
+  },
+  "segments": [
+    {
+      "id": "hook_a",
+      "scene": "hook",
+      "text": "Năm 1866, một đội quân 80 người ra trận,",
+      "start": 0.25,
+      "end": 4.0279,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "hook_b",
+      "scene": "hook",
+      "text": "nhưng lúc về lại thành 81 người.",
+      "start": 4.2479,
+      "end": 6.3061,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "setting_a",
+      "scene": "setting",
+      "text": "Chuyện có thật ở quốc gia tí hon Liechtenstein.",
+      "start": 6.6561,
+      "end": 9.1729,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "setting_b",
+      "scene": "setting",
+      "text": "Cả nước gom hết đúng 80 anh lính, hành quân lên đèo núi canh giặc.",
+      "start": 9.3929,
+      "end": 13.0399,
+      "pauseAfter": 0.3
+    },
+    {
+      "id": "dread_a",
+      "scene": "dread",
+      "text": "Ai cũng tưởng họ sẽ đụng độ đại bác, phục kích, một đi không trở lại.",
+      "start": 13.3399,
+      "end": 17.1948,
+      "pauseAfter": 0.36
+    },
+    {
+      "id": "twist_intro",
+      "scene": "blueshift",
+      "text": "Nhưng sự thật là...",
+      "start": 17.5548,
+      "end": 18.9345,
+      "pauseAfter": 0.32
+    },
+    {
+      "id": "blueshift_body",
+      "scene": "blueshift",
+      "text": "suốt sáu tuần liền, chẳng có lấy một tên địch nào xuất hiện.",
+      "start": 19.2545,
+      "end": 22.3323,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "picnic_a",
+      "scene": "picnic",
+      "text": "Thay vì bắn nhau, cả đội ngồi ngắm núi, uống rượu vang và đánh bài.",
+      "start": 22.5723,
+      "end": 26.3146,
+      "pauseAfter": 0.34
+    },
+    {
+      "id": "homecoming_a",
+      "scene": "counting",
+      "text": "Hòa bình lập lại, cả đội diễu hành về lâu đài.",
+      "start": 26.6546,
+      "end": 29.3053,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "counting_a",
+      "scene": "counting",
+      "text": "Nhưng khi chỉ huy điểm danh: bảy chín, tám mươi...",
+      "start": 29.5453,
+      "end": 32.5862,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "counting_b",
+      "scene": "counting",
+      "text": "tám mốt?!",
+      "start": 32.8462,
+      "end": 33.5737,
+      "pauseAfter": 0.45
+    },
+    {
+      "id": "reveal_a",
+      "scene": "reveal",
+      "text": "Hóa ra, một sĩ quan Áo thấy cả nhóm vui quá nên đi ké về luôn!",
+      "start": 34.0237,
+      "end": 37.6871,
+      "pauseAfter": 0.34
+    },
+    {
+      "id": "finale_a",
+      "scene": "finale",
+      "text": "Hai năm sau, Liechtenstein giải tán quân đội vĩnh viễn.",
+      "start": 38.0271,
+      "end": 41.2963,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "finale_b",
+      "scene": "finale",
+      "text": "Đúng là thắng mà chẳng cần bắn một phát nào!",
+      "start": 41.5363,
+      "end": 43.8672,
+      "pauseAfter": 0.7
+    }
+  ],
+  "words": [
+    {
+      "text": "Năm",
+      "start": 0.35,
+      "end": 0.6513,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "1866",
+      "start": 0.6513,
+      "end": 2.091,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "một",
+      "start": 2.2585,
+      "end": 2.4705,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "đội",
+      "start": 2.4705,
+      "end": 2.6491,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "quân",
+      "start": 2.6491,
+      "end": 2.8723,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "80",
+      "start": 2.8723,
+      "end": 3.1625,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "người",
+      "start": 3.1625,
+      "end": 3.3969,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "ra",
+      "start": 3.3969,
+      "end": 3.5643,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "trận",
+      "start": 3.5643,
+      "end": 3.888,
+      "segmentId": "hook_a",
+      "scene": "hook"
+    },
+    {
+      "text": "nhưng",
+      "start": 4.3479,
+      "end": 4.6661,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "lúc",
+      "start": 4.6661,
+      "end": 4.8479,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "về",
+      "start": 4.8479,
+      "end": 5.0298,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "lại",
+      "start": 5.0298,
+      "end": 5.2002,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "thành",
+      "start": 5.2002,
+      "end": 5.4389,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "81",
+      "start": 5.4389,
+      "end": 5.9048,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "người",
+      "start": 5.9048,
+      "end": 6.1661,
+      "segmentId": "hook_b",
+      "scene": "hook"
+    },
+    {
+      "text": "Chuyện",
+      "start": 6.7561,
+      "end": 7.0128,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "có",
+      "start": 7.0128,
+      "end": 7.1244,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "thật",
+      "start": 7.1244,
+      "end": 7.37,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "ở",
+      "start": 7.37,
+      "end": 7.45,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "quốc",
+      "start": 7.4369,
+      "end": 7.6378,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "gia",
+      "start": 7.6378,
+      "end": 7.7941,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "tí",
+      "start": 7.7941,
+      "end": 8.0396,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "hon",
+      "start": 8.0396,
+      "end": 8.2851,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "Liechtenstein",
+      "start": 8.2851,
+      "end": 9.0329,
+      "segmentId": "setting_a",
+      "scene": "setting"
+    },
+    {
+      "text": "Cả",
+      "start": 9.4929,
+      "end": 9.6478,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "nước",
+      "start": 9.6478,
+      "end": 9.869,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "gom",
+      "start": 9.869,
+      "end": 10.1234,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "hết",
+      "start": 10.1234,
+      "end": 10.3004,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "đúng",
+      "start": 10.3004,
+      "end": 10.5106,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "80",
+      "start": 10.5106,
+      "end": 10.8535,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "anh",
+      "start": 10.8535,
+      "end": 11.0526,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "lính",
+      "start": 11.0526,
+      "end": 11.3292,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "hành",
+      "start": 11.4951,
+      "end": 11.7163,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "quân",
+      "start": 11.7163,
+      "end": 11.9265,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "lên",
+      "start": 11.9265,
+      "end": 12.1367,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "đèo",
+      "start": 12.1367,
+      "end": 12.3137,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "núi",
+      "start": 12.3137,
+      "end": 12.5017,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "canh",
+      "start": 12.5017,
+      "end": 12.7119,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "giặc",
+      "start": 12.7119,
+      "end": 12.9,
+      "segmentId": "setting_b",
+      "scene": "setting"
+    },
+    {
+      "text": "Ai",
+      "start": 13.4399,
+      "end": 13.6651,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "cũng",
+      "start": 13.6651,
+      "end": 13.8679,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "tưởng",
+      "start": 13.8679,
+      "end": 14.0706,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "họ",
+      "start": 14.0706,
+      "end": 14.2733,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "sẽ",
+      "start": 14.2733,
+      "end": 14.3971,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "đụng",
+      "start": 14.3971,
+      "end": 14.5999,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "độ",
+      "start": 14.5999,
+      "end": 14.7913,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "đại",
+      "start": 14.7913,
+      "end": 14.9827,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "bác",
+      "start": 14.9827,
+      "end": 15.2192,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "phục",
+      "start": 15.3881,
+      "end": 15.6134,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "kích",
+      "start": 15.6134,
+      "end": 15.8386,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "một",
+      "start": 16.0075,
+      "end": 16.2215,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "đi",
+      "start": 16.2215,
+      "end": 16.3791,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "không",
+      "start": 16.3791,
+      "end": 16.5818,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "trở",
+      "start": 16.5818,
+      "end": 16.7395,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "lại",
+      "start": 16.7395,
+      "end": 17.0548,
+      "segmentId": "dread_a",
+      "scene": "dread"
+    },
+    {
+      "text": "Nhưng",
+      "start": 17.6548,
+      "end": 17.9979,
+      "segmentId": "twist_intro",
+      "scene": "blueshift"
+    },
+    {
+      "text": "sự",
+      "start": 17.9979,
+      "end": 18.2552,
+      "segmentId": "twist_intro",
+      "scene": "blueshift"
+    },
+    {
+      "text": "thật",
+      "start": 18.2553,
+      "end": 18.4636,
+      "segmentId": "twist_intro",
+      "scene": "blueshift"
+    },
+    {
+      "text": "là",
+      "start": 18.4636,
+      "end": 18.7945,
+      "segmentId": "twist_intro",
+      "scene": "blueshift"
+    },
+    {
+      "text": "suốt",
+      "start": 19.3545,
+      "end": 19.6022,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "sáu",
+      "start": 19.6022,
+      "end": 19.8274,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "tuần",
+      "start": 19.8274,
+      "end": 20.0301,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "liền",
+      "start": 20.0301,
+      "end": 20.3004,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "chẳng",
+      "start": 20.4468,
+      "end": 20.6833,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "có",
+      "start": 20.6833,
+      "end": 20.7846,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "lấy",
+      "start": 20.7846,
+      "end": 20.9423,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "một",
+      "start": 20.9423,
+      "end": 21.1563,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "tên",
+      "start": 21.1563,
+      "end": 21.3477,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "địch",
+      "start": 21.3477,
+      "end": 21.5166,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "nào",
+      "start": 21.5166,
+      "end": 21.7081,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "xuất",
+      "start": 21.7081,
+      "end": 21.877,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "hiện",
+      "start": 21.877,
+      "end": 22.1924,
+      "segmentId": "blueshift_body",
+      "scene": "blueshift"
+    },
+    {
+      "text": "Thay",
+      "start": 22.6723,
+      "end": 22.9088,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "vì",
+      "start": 22.9088,
+      "end": 23.0327,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "bắn",
+      "start": 23.0327,
+      "end": 23.2241,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "nhau",
+      "start": 23.2241,
+      "end": 23.5282,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "cả",
+      "start": 23.6633,
+      "end": 23.7985,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "đội",
+      "start": 23.7985,
+      "end": 23.9674,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "ngồi",
+      "start": 23.9674,
+      "end": 24.1926,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "ngắm",
+      "start": 24.1926,
+      "end": 24.4291,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "núi",
+      "start": 24.4291,
+      "end": 24.7557,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "uống",
+      "start": 24.9133,
+      "end": 25.1498,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "rượu",
+      "start": 25.1498,
+      "end": 25.33,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "vang",
+      "start": 25.33,
+      "end": 25.6115,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "và",
+      "start": 25.6115,
+      "end": 25.7354,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "đánh",
+      "start": 25.7354,
+      "end": 25.9043,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "bài",
+      "start": 25.9043,
+      "end": 26.1746,
+      "segmentId": "picnic_a",
+      "scene": "picnic"
+    },
+    {
+      "text": "Hòa",
+      "start": 26.7546,
+      "end": 26.9555,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "bình",
+      "start": 26.9555,
+      "end": 27.1563,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "lập",
+      "start": 27.1564,
+      "end": 27.335,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "lại",
+      "start": 27.335,
+      "end": 27.6586,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "cả",
+      "start": 27.8037,
+      "end": 27.96,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "đội",
+      "start": 27.96,
+      "end": 28.1385,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "diễu",
+      "start": 28.1385,
+      "end": 28.3729,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "hành",
+      "start": 28.3729,
+      "end": 28.5961,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "về",
+      "start": 28.5961,
+      "end": 28.7188,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "lâu",
+      "start": 28.7189,
+      "end": 28.9197,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "đài",
+      "start": 28.9197,
+      "end": 29.1653,
+      "segmentId": "homecoming_a",
+      "scene": "counting"
+    },
+    {
+      "text": "Nhưng",
+      "start": 29.6453,
+      "end": 29.9578,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "khi",
+      "start": 29.9578,
+      "end": 30.1429,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "chỉ",
+      "start": 30.1429,
+      "end": 30.3397,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "huy",
+      "start": 30.3397,
+      "end": 30.4902,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "điểm",
+      "start": 30.4902,
+      "end": 30.6985,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "danh",
+      "start": 30.6985,
+      "end": 31.011,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "bảy",
+      "start": 31.1615,
+      "end": 31.4045,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "chín",
+      "start": 31.4045,
+      "end": 31.7633,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "tám",
+      "start": 31.9369,
+      "end": 32.1569,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "mươi",
+      "start": 32.1569,
+      "end": 32.4462,
+      "segmentId": "counting_a",
+      "scene": "counting"
+    },
+    {
+      "text": "tám",
+      "start": 32.9462,
+      "end": 33.2337,
+      "segmentId": "counting_b",
+      "scene": "counting"
+    },
+    {
+      "text": "mốt",
+      "start": 33.2337,
+      "end": 33.4337,
+      "segmentId": "counting_b",
+      "scene": "counting"
+    },
+    {
+      "text": "Hóa",
+      "start": 34.1237,
+      "end": 34.3714,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "ra",
+      "start": 34.3714,
+      "end": 34.653,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "một",
+      "start": 34.7993,
+      "end": 34.957,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "sĩ",
+      "start": 34.957,
+      "end": 35.171,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "quan",
+      "start": 35.171,
+      "end": 35.43,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "Áo",
+      "start": 35.43,
+      "end": 35.5876,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "thấy",
+      "start": 35.5876,
+      "end": 35.8016,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "cả",
+      "start": 35.8016,
+      "end": 35.9255,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "nhóm",
+      "start": 35.9255,
+      "end": 36.1845,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "vui",
+      "start": 36.1845,
+      "end": 36.3309,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "quá",
+      "start": 36.3309,
+      "end": 36.5786,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "nên",
+      "start": 36.5786,
+      "end": 36.7701,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "đi",
+      "start": 36.7701,
+      "end": 36.8827,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "ké",
+      "start": 36.8827,
+      "end": 37.1304,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "về",
+      "start": 37.1304,
+      "end": 37.2543,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "luôn",
+      "start": 37.2543,
+      "end": 37.5471,
+      "segmentId": "reveal_a",
+      "scene": "reveal"
+    },
+    {
+      "text": "Hai",
+      "start": 38.1271,
+      "end": 38.3636,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "năm",
+      "start": 38.3636,
+      "end": 38.4987,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "sau",
+      "start": 38.4987,
+      "end": 38.8703,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "Liechtenstein",
+      "start": 39.028,
+      "end": 39.805,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "giải",
+      "start": 39.805,
+      "end": 40.0077,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "tán",
+      "start": 40.0077,
+      "end": 40.2554,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "quân",
+      "start": 40.2554,
+      "end": 40.4469,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "đội",
+      "start": 40.4469,
+      "end": 40.6158,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "vĩnh",
+      "start": 40.6158,
+      "end": 40.8072,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "viễn",
+      "start": 40.8072,
+      "end": 41.1563,
+      "segmentId": "finale_a",
+      "scene": "finale"
+    },
+    {
+      "text": "Đúng",
+      "start": 41.6363,
+      "end": 41.909,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "là",
+      "start": 41.909,
+      "end": 42.034,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "thắng",
+      "start": 42.034,
+      "end": 42.3067,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "mà",
+      "start": 42.3067,
+      "end": 42.4431,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "chẳng",
+      "start": 42.4431,
+      "end": 42.6931,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "cần",
+      "start": 42.6931,
+      "end": 42.909,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "bắn",
+      "start": 42.909,
+      "end": 43.1249,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "một",
+      "start": 43.1249,
+      "end": 43.2499,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "phát",
+      "start": 43.2499,
+      "end": 43.4658,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    },
+    {
+      "text": "nào",
+      "start": 43.4658,
+      "end": 43.7272,
+      "segmentId": "finale_b",
+      "scene": "finale"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.35,
+      "end": 0.6513,
+      "scene": "hook",
+      "segmentId": "hook_a",
+      "words": [
+        {
+          "text": "Năm",
+          "start": 0.35,
+          "end": 0.6513
+        }
+      ]
+    },
+    {
+      "start": 0.6513,
+      "end": 2.091,
+      "scene": "hook",
+      "segmentId": "hook_a",
+      "words": [
+        {
+          "text": "1866",
+          "start": 0.6513,
+          "end": 2.091
+        }
+      ]
+    },
+    {
+      "start": 2.2585,
+      "end": 2.8723,
+      "scene": "hook",
+      "segmentId": "hook_a",
+      "words": [
+        {
+          "text": "một",
+          "start": 2.2585,
+          "end": 2.4705
+        },
+        {
+          "text": "đội",
+          "start": 2.4705,
+          "end": 2.6491
+        },
+        {
+          "text": "quân",
+          "start": 2.6491,
+          "end": 2.8723
+        }
+      ]
+    },
+    {
+      "start": 2.8723,
+      "end": 3.1625,
+      "scene": "hook",
+      "segmentId": "hook_a",
+      "words": [
+        {
+          "text": "80",
+          "start": 2.8723,
+          "end": 3.1625
+        }
+      ]
+    },
+    {
+      "start": 3.1625,
+      "end": 3.888,
+      "scene": "hook",
+      "segmentId": "hook_a",
+      "words": [
+        {
+          "text": "người",
+          "start": 3.1625,
+          "end": 3.3969
+        },
+        {
+          "text": "ra",
+          "start": 3.3969,
+          "end": 3.5643
+        },
+        {
+          "text": "trận",
+          "start": 3.5643,
+          "end": 3.888
+        }
+      ]
+    },
+    {
+      "start": 4.3479,
+      "end": 5.0298,
+      "scene": "hook",
+      "segmentId": "hook_b",
+      "words": [
+        {
+          "text": "nhưng",
+          "start": 4.3479,
+          "end": 4.6661
+        },
+        {
+          "text": "lúc",
+          "start": 4.6661,
+          "end": 4.8479
+        },
+        {
+          "text": "về",
+          "start": 4.8479,
+          "end": 5.0298
+        }
+      ]
+    },
+    {
+      "start": 5.0298,
+      "end": 5.4389,
+      "scene": "hook",
+      "segmentId": "hook_b",
+      "words": [
+        {
+          "text": "lại",
+          "start": 5.0298,
+          "end": 5.2002
+        },
+        {
+          "text": "thành",
+          "start": 5.2002,
+          "end": 5.4389
+        }
+      ]
+    },
+    {
+      "start": 5.4389,
+      "end": 5.9048,
+      "scene": "hook",
+      "segmentId": "hook_b",
+      "words": [
+        {
+          "text": "81",
+          "start": 5.4389,
+          "end": 5.9048
+        }
+      ]
+    },
+    {
+      "start": 5.9048,
+      "end": 6.1661,
+      "scene": "hook",
+      "segmentId": "hook_b",
+      "words": [
+        {
+          "text": "người",
+          "start": 5.9048,
+          "end": 6.1661
+        }
+      ]
+    },
+    {
+      "start": 6.7561,
+      "end": 7.37,
+      "scene": "setting",
+      "segmentId": "setting_a",
+      "words": [
+        {
+          "text": "Chuyện",
+          "start": 6.7561,
+          "end": 7.0128
+        },
+        {
+          "text": "có",
+          "start": 7.0128,
+          "end": 7.1244
+        },
+        {
+          "text": "thật",
+          "start": 7.1244,
+          "end": 7.37
+        }
+      ]
+    },
+    {
+      "start": 7.37,
+      "end": 7.7941,
+      "scene": "setting",
+      "segmentId": "setting_a",
+      "words": [
+        {
+          "text": "ở",
+          "start": 7.37,
+          "end": 7.45
+        },
+        {
+          "text": "quốc",
+          "start": 7.4369,
+          "end": 7.6378
+        },
+        {
+          "text": "gia",
+          "start": 7.6378,
+          "end": 7.7941
+        }
+      ]
+    },
+    {
+      "start": 7.7941,
+      "end": 8.2851,
+      "scene": "setting",
+      "segmentId": "setting_a",
+      "words": [
+        {
+          "text": "tí",
+          "start": 7.7941,
+          "end": 8.0396
+        },
+        {
+          "text": "hon",
+          "start": 8.0396,
+          "end": 8.2851
+        }
+      ]
+    },
+    {
+      "start": 8.2851,
+      "end": 9.0329,
+      "scene": "setting",
+      "segmentId": "setting_a",
+      "words": [
+        {
+          "text": "Liechtenstein",
+          "start": 8.2851,
+          "end": 9.0329
+        }
+      ]
+    },
+    {
+      "start": 9.4929,
+      "end": 10.1234,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "Cả",
+          "start": 9.4929,
+          "end": 9.6478
+        },
+        {
+          "text": "nước",
+          "start": 9.6478,
+          "end": 9.869
+        },
+        {
+          "text": "gom",
+          "start": 9.869,
+          "end": 10.1234
+        }
+      ]
+    },
+    {
+      "start": 10.1234,
+      "end": 10.5106,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "hết",
+          "start": 10.1234,
+          "end": 10.3004
+        },
+        {
+          "text": "đúng",
+          "start": 10.3004,
+          "end": 10.5106
+        }
+      ]
+    },
+    {
+      "start": 10.5106,
+      "end": 10.8535,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "80",
+          "start": 10.5106,
+          "end": 10.8535
+        }
+      ]
+    },
+    {
+      "start": 10.8535,
+      "end": 11.7163,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "anh",
+          "start": 10.8535,
+          "end": 11.0526
+        },
+        {
+          "text": "lính",
+          "start": 11.0526,
+          "end": 11.3292
+        },
+        {
+          "text": "hành",
+          "start": 11.4951,
+          "end": 11.7163
+        }
+      ]
+    },
+    {
+      "start": 11.7163,
+      "end": 12.3137,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "quân",
+          "start": 11.7163,
+          "end": 11.9265
+        },
+        {
+          "text": "lên",
+          "start": 11.9265,
+          "end": 12.1367
+        },
+        {
+          "text": "đèo",
+          "start": 12.1367,
+          "end": 12.3137
+        }
+      ]
+    },
+    {
+      "start": 12.3137,
+      "end": 12.9,
+      "scene": "setting",
+      "segmentId": "setting_b",
+      "words": [
+        {
+          "text": "núi",
+          "start": 12.3137,
+          "end": 12.5017
+        },
+        {
+          "text": "canh",
+          "start": 12.5017,
+          "end": 12.7119
+        },
+        {
+          "text": "giặc",
+          "start": 12.7119,
+          "end": 12.9
+        }
+      ]
+    },
+    {
+      "start": 13.4399,
+      "end": 14.0706,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "Ai",
+          "start": 13.4399,
+          "end": 13.6651
+        },
+        {
+          "text": "cũng",
+          "start": 13.6651,
+          "end": 13.8679
+        },
+        {
+          "text": "tưởng",
+          "start": 13.8679,
+          "end": 14.0706
+        }
+      ]
+    },
+    {
+      "start": 14.0706,
+      "end": 14.5999,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "họ",
+          "start": 14.0706,
+          "end": 14.2733
+        },
+        {
+          "text": "sẽ",
+          "start": 14.2733,
+          "end": 14.3971
+        },
+        {
+          "text": "đụng",
+          "start": 14.3971,
+          "end": 14.5999
+        }
+      ]
+    },
+    {
+      "start": 14.5999,
+      "end": 15.2192,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "độ",
+          "start": 14.5999,
+          "end": 14.7913
+        },
+        {
+          "text": "đại",
+          "start": 14.7913,
+          "end": 14.9827
+        },
+        {
+          "text": "bác",
+          "start": 14.9827,
+          "end": 15.2192
+        }
+      ]
+    },
+    {
+      "start": 15.3881,
+      "end": 16.2215,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "phục",
+          "start": 15.3881,
+          "end": 15.6134
+        },
+        {
+          "text": "kích",
+          "start": 15.6134,
+          "end": 15.8386
+        },
+        {
+          "text": "một",
+          "start": 16.0075,
+          "end": 16.2215
+        }
+      ]
+    },
+    {
+      "start": 16.2215,
+      "end": 16.7395,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "đi",
+          "start": 16.2215,
+          "end": 16.3791
+        },
+        {
+          "text": "không",
+          "start": 16.3791,
+          "end": 16.5818
+        },
+        {
+          "text": "trở",
+          "start": 16.5818,
+          "end": 16.7395
+        }
+      ]
+    },
+    {
+      "start": 16.7395,
+      "end": 17.0548,
+      "scene": "dread",
+      "segmentId": "dread_a",
+      "words": [
+        {
+          "text": "lại",
+          "start": 16.7395,
+          "end": 17.0548
+        }
+      ]
+    },
+    {
+      "start": 17.6548,
+      "end": 18.4636,
+      "scene": "blueshift",
+      "segmentId": "twist_intro",
+      "words": [
+        {
+          "text": "Nhưng",
+          "start": 17.6548,
+          "end": 17.9979
+        },
+        {
+          "text": "sự",
+          "start": 17.9979,
+          "end": 18.2552
+        },
+        {
+          "text": "thật",
+          "start": 18.2553,
+          "end": 18.4636
+        }
+      ]
+    },
+    {
+      "start": 18.4636,
+      "end": 18.7945,
+      "scene": "blueshift",
+      "segmentId": "twist_intro",
+      "words": [
+        {
+          "text": "là",
+          "start": 18.4636,
+          "end": 18.7945
+        }
+      ]
+    },
+    {
+      "start": 19.3545,
+      "end": 20.0301,
+      "scene": "blueshift",
+      "segmentId": "blueshift_body",
+      "words": [
+        {
+          "text": "suốt",
+          "start": 19.3545,
+          "end": 19.6022
+        },
+        {
+          "text": "sáu",
+          "start": 19.6022,
+          "end": 19.8274
+        },
+        {
+          "text": "tuần",
+          "start": 19.8274,
+          "end": 20.0301
+        }
+      ]
+    },
+    {
+      "start": 20.0301,
+      "end": 20.7846,
+      "scene": "blueshift",
+      "segmentId": "blueshift_body",
+      "words": [
+        {
+          "text": "liền",
+          "start": 20.0301,
+          "end": 20.3004
+        },
+        {
+          "text": "chẳng",
+          "start": 20.4468,
+          "end": 20.6833
+        },
+        {
+          "text": "có",
+          "start": 20.6833,
+          "end": 20.7846
+        }
+      ]
+    },
+    {
+      "start": 20.7846,
+      "end": 21.3477,
+      "scene": "blueshift",
+      "segmentId": "blueshift_body",
+      "words": [
+        {
+          "text": "lấy",
+          "start": 20.7846,
+          "end": 20.9423
+        },
+        {
+          "text": "một",
+          "start": 20.9423,
+          "end": 21.1563
+        },
+        {
+          "text": "tên",
+          "start": 21.1563,
+          "end": 21.3477
+        }
+      ]
+    },
+    {
+      "start": 21.3477,
+      "end": 21.877,
+      "scene": "blueshift",
+      "segmentId": "blueshift_body",
+      "words": [
+        {
+          "text": "địch",
+          "start": 21.3477,
+          "end": 21.5166
+        },
+        {
+          "text": "nào",
+          "start": 21.5166,
+          "end": 21.7081
+        },
+        {
+          "text": "xuất",
+          "start": 21.7081,
+          "end": 21.877
+        }
+      ]
+    },
+    {
+      "start": 21.877,
+      "end": 22.1924,
+      "scene": "blueshift",
+      "segmentId": "blueshift_body",
+      "words": [
+        {
+          "text": "hiện",
+          "start": 21.877,
+          "end": 22.1924
+        }
+      ]
+    },
+    {
+      "start": 22.6723,
+      "end": 23.2241,
+      "scene": "picnic",
+      "segmentId": "picnic_a",
+      "words": [
+        {
+          "text": "Thay",
+          "start": 22.6723,
+          "end": 22.9088
+        },
+        {
+          "text": "vì",
+          "start": 22.9088,
+          "end": 23.0327
+        },
+        {
+          "text": "bắn",
+          "start": 23.0327,
+          "end": 23.2241
+        }
+      ]
+    },
+    {
+      "start": 23.2241,
+      "end": 23.9674,
+      "scene": "picnic",
+      "segmentId": "picnic_a",
+      "words": [
+        {
+          "text": "nhau",
+          "start": 23.2241,
+          "end": 23.5282
+        },
+        {
+          "text": "cả",
+          "start": 23.6633,
+          "end": 23.7985
+        },
+        {
+          "text": "đội",
+          "start": 23.7985,
+          "end": 23.9674
+        }
+      ]
+    },
+    {
+      "start": 23.9674,
+      "end": 24.7557,
+      "scene": "picnic",
+      "segmentId": "picnic_a",
+      "words": [
+        {
+          "text": "ngồi",
+          "start": 23.9674,
+          "end": 24.1926
+        },
+        {
+          "text": "ngắm",
+          "start": 24.1926,
+          "end": 24.4291
+        },
+        {
+          "text": "núi",
+          "start": 24.4291,
+          "end": 24.7557
+        }
+      ]
+    },
+    {
+      "start": 24.9133,
+      "end": 25.6115,
+      "scene": "picnic",
+      "segmentId": "picnic_a",
+      "words": [
+        {
+          "text": "uống",
+          "start": 24.9133,
+          "end": 25.1498
+        },
+        {
+          "text": "rượu",
+          "start": 25.1498,
+          "end": 25.33
+        },
+        {
+          "text": "vang",
+          "start": 25.33,
+          "end": 25.6115
+        }
+      ]
+    },
+    {
+      "start": 25.6115,
+      "end": 26.1746,
+      "scene": "picnic",
+      "segmentId": "picnic_a",
+      "words": [
+        {
+          "text": "và",
+          "start": 25.6115,
+          "end": 25.7354
+        },
+        {
+          "text": "đánh",
+          "start": 25.7354,
+          "end": 25.9043
+        },
+        {
+          "text": "bài",
+          "start": 25.9043,
+          "end": 26.1746
+        }
+      ]
+    },
+    {
+      "start": 26.7546,
+      "end": 27.335,
+      "scene": "counting",
+      "segmentId": "homecoming_a",
+      "words": [
+        {
+          "text": "Hòa",
+          "start": 26.7546,
+          "end": 26.9555
+        },
+        {
+          "text": "bình",
+          "start": 26.9555,
+          "end": 27.1563
+        },
+        {
+          "text": "lập",
+          "start": 27.1564,
+          "end": 27.335
+        }
+      ]
+    },
+    {
+      "start": 27.335,
+      "end": 28.1385,
+      "scene": "counting",
+      "segmentId": "homecoming_a",
+      "words": [
+        {
+          "text": "lại",
+          "start": 27.335,
+          "end": 27.6586
+        },
+        {
+          "text": "cả",
+          "start": 27.8037,
+          "end": 27.96
+        },
+        {
+          "text": "đội",
+          "start": 27.96,
+          "end": 28.1385
+        }
+      ]
+    },
+    {
+      "start": 28.1385,
+      "end": 28.7188,
+      "scene": "counting",
+      "segmentId": "homecoming_a",
+      "words": [
+        {
+          "text": "diễu",
+          "start": 28.1385,
+          "end": 28.3729
+        },
+        {
+          "text": "hành",
+          "start": 28.3729,
+          "end": 28.5961
+        },
+        {
+          "text": "về",
+          "start": 28.5961,
+          "end": 28.7188
+        }
+      ]
+    },
+    {
+      "start": 28.7189,
+      "end": 29.1653,
+      "scene": "counting",
+      "segmentId": "homecoming_a",
+      "words": [
+        {
+          "text": "lâu",
+          "start": 28.7189,
+          "end": 28.9197
+        },
+        {
+          "text": "đài",
+          "start": 28.9197,
+          "end": 29.1653
+        }
+      ]
+    },
+    {
+      "start": 29.6453,
+      "end": 30.3397,
+      "scene": "counting",
+      "segmentId": "counting_a",
+      "words": [
+        {
+          "text": "Nhưng",
+          "start": 29.6453,
+          "end": 29.9578
+        },
+        {
+          "text": "khi",
+          "start": 29.9578,
+          "end": 30.1429
+        },
+        {
+          "text": "chỉ",
+          "start": 30.1429,
+          "end": 30.3397
+        }
+      ]
+    },
+    {
+      "start": 30.3397,
+      "end": 31.011,
+      "scene": "counting",
+      "segmentId": "counting_a",
+      "words": [
+        {
+          "text": "huy",
+          "start": 30.3397,
+          "end": 30.4902
+        },
+        {
+          "text": "điểm",
+          "start": 30.4902,
+          "end": 30.6985
+        },
+        {
+          "text": "danh",
+          "start": 30.6985,
+          "end": 31.011
+        }
+      ]
+    },
+    {
+      "start": 31.1615,
+      "end": 32.1569,
+      "scene": "counting",
+      "segmentId": "counting_a",
+      "words": [
+        {
+          "text": "bảy",
+          "start": 31.1615,
+          "end": 31.4045
+        },
+        {
+          "text": "chín",
+          "start": 31.4045,
+          "end": 31.7633
+        },
+        {
+          "text": "tám",
+          "start": 31.9369,
+          "end": 32.1569
+        }
+      ]
+    },
+    {
+      "start": 32.1569,
+      "end": 32.4462,
+      "scene": "counting",
+      "segmentId": "counting_a",
+      "words": [
+        {
+          "text": "mươi",
+          "start": 32.1569,
+          "end": 32.4462
+        }
+      ]
+    },
+    {
+      "start": 32.9462,
+      "end": 33.2337,
+      "scene": "counting",
+      "segmentId": "counting_b",
+      "words": [
+        {
+          "text": "tám",
+          "start": 32.9462,
+          "end": 33.2337
+        }
+      ]
+    },
+    {
+      "start": 33.2337,
+      "end": 33.4337,
+      "scene": "counting",
+      "segmentId": "counting_b",
+      "words": [
+        {
+          "text": "mốt",
+          "start": 33.2337,
+          "end": 33.4337
+        }
+      ]
+    },
+    {
+      "start": 34.1237,
+      "end": 34.957,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "Hóa",
+          "start": 34.1237,
+          "end": 34.3714
+        },
+        {
+          "text": "ra",
+          "start": 34.3714,
+          "end": 34.653
+        },
+        {
+          "text": "một",
+          "start": 34.7993,
+          "end": 34.957
+        }
+      ]
+    },
+    {
+      "start": 34.957,
+      "end": 35.5876,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "sĩ",
+          "start": 34.957,
+          "end": 35.171
+        },
+        {
+          "text": "quan",
+          "start": 35.171,
+          "end": 35.43
+        },
+        {
+          "text": "Áo",
+          "start": 35.43,
+          "end": 35.5876
+        }
+      ]
+    },
+    {
+      "start": 35.5876,
+      "end": 36.1845,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "thấy",
+          "start": 35.5876,
+          "end": 35.8016
+        },
+        {
+          "text": "cả",
+          "start": 35.8016,
+          "end": 35.9255
+        },
+        {
+          "text": "nhóm",
+          "start": 35.9255,
+          "end": 36.1845
+        }
+      ]
+    },
+    {
+      "start": 36.1845,
+      "end": 36.7701,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "vui",
+          "start": 36.1845,
+          "end": 36.3309
+        },
+        {
+          "text": "quá",
+          "start": 36.3309,
+          "end": 36.5786
+        },
+        {
+          "text": "nên",
+          "start": 36.5786,
+          "end": 36.7701
+        }
+      ]
+    },
+    {
+      "start": 36.7701,
+      "end": 37.2543,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "đi",
+          "start": 36.7701,
+          "end": 36.8827
+        },
+        {
+          "text": "ké",
+          "start": 36.8827,
+          "end": 37.1304
+        },
+        {
+          "text": "về",
+          "start": 37.1304,
+          "end": 37.2543
+        }
+      ]
+    },
+    {
+      "start": 37.2543,
+      "end": 37.5471,
+      "scene": "reveal",
+      "segmentId": "reveal_a",
+      "words": [
+        {
+          "text": "luôn",
+          "start": 37.2543,
+          "end": 37.5471
+        }
+      ]
+    },
+    {
+      "start": 38.1271,
+      "end": 38.8703,
+      "scene": "finale",
+      "segmentId": "finale_a",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 38.1271,
+          "end": 38.3636
+        },
+        {
+          "text": "năm",
+          "start": 38.3636,
+          "end": 38.4987
+        },
+        {
+          "text": "sau",
+          "start": 38.4987,
+          "end": 38.8703
+        }
+      ]
+    },
+    {
+      "start": 39.028,
+      "end": 39.805,
+      "scene": "finale",
+      "segmentId": "finale_a",
+      "words": [
+        {
+          "text": "Liechtenstein",
+          "start": 39.028,
+          "end": 39.805
+        }
+      ]
+    },
+    {
+      "start": 39.805,
+      "end": 40.4469,
+      "scene": "finale",
+      "segmentId": "finale_a",
+      "words": [
+        {
+          "text": "giải",
+          "start": 39.805,
+          "end": 40.0077
+        },
+        {
+          "text": "tán",
+          "start": 40.0077,
+          "end": 40.2554
+        },
+        {
+          "text": "quân",
+          "start": 40.2554,
+          "end": 40.4469
+        }
+      ]
+    },
+    {
+      "start": 40.4469,
+      "end": 41.1563,
+      "scene": "finale",
+      "segmentId": "finale_a",
+      "words": [
+        {
+          "text": "đội",
+          "start": 40.4469,
+          "end": 40.6158
+        },
+        {
+          "text": "vĩnh",
+          "start": 40.6158,
+          "end": 40.8072
+        },
+        {
+          "text": "viễn",
+          "start": 40.8072,
+          "end": 41.1563
+        }
+      ]
+    },
+    {
+      "start": 41.6363,
+      "end": 42.3067,
+      "scene": "finale",
+      "segmentId": "finale_b",
+      "words": [
+        {
+          "text": "Đúng",
+          "start": 41.6363,
+          "end": 41.909
+        },
+        {
+          "text": "là",
+          "start": 41.909,
+          "end": 42.034
+        },
+        {
+          "text": "thắng",
+          "start": 42.034,
+          "end": 42.3067
+        }
+      ]
+    },
+    {
+      "start": 42.3067,
+      "end": 42.909,
+      "scene": "finale",
+      "segmentId": "finale_b",
+      "words": [
+        {
+          "text": "mà",
+          "start": 42.3067,
+          "end": 42.4431
+        },
+        {
+          "text": "chẳng",
+          "start": 42.4431,
+          "end": 42.6931
+        },
+        {
+          "text": "cần",
+          "start": 42.6931,
+          "end": 42.909
+        }
+      ]
+    },
+    {
+      "start": 42.909,
+      "end": 43.4658,
+      "scene": "finale",
+      "segmentId": "finale_b",
+      "words": [
+        {
+          "text": "bắn",
+          "start": 42.909,
+          "end": 43.1249
+        },
+        {
+          "text": "một",
+          "start": 43.1249,
+          "end": 43.2499
+        },
+        {
+          "text": "phát",
+          "start": 43.2499,
+          "end": 43.4658
+        }
+      ]
+    },
+    {
+      "start": 43.4658,
+      "end": 43.7272,
+      "scene": "finale",
+      "segmentId": "finale_b",
+      "words": [
+        {
+          "text": "nào",
+          "start": 43.4658,
+          "end": 43.7272
+        }
+      ]
+    }
+  ],
+  "mouthEnergy": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.319,
+    0.983,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.397,
+    0.252,
+    0.792,
+    0.993,
+    1.0,
+    1.0,
+    0.72,
+    0.688,
+    0.306,
+    0.013,
+    0.192,
+    1.0,
+    1.0,
+    0.992,
+    1.0,
+    1.0,
+    0.086,
+    1.0,
+    1.0,
+    0.701,
+    0.882,
+    0.555,
+    0.344,
+    0.301,
+    0.981,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.367,
+    0.363,
+    0.567,
+    1.0,
+    1.0,
+    1.0,
+    0.975,
+    0.985,
+    0.648,
+    0.069,
+    0.003,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.478,
+    1.0,
+    1.0,
+    0.8,
+    0.133,
+    0.204,
+    0.469,
+    1.0,
+    1.0,
+    0.883,
+    0.468,
+    0.045,
+    0.097,
+    1.0,
+    1.0,
+    0.97,
+    0.836,
+    0.18,
+    0.039,
+    0.93,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.264,
+    0.141,
+    1.0,
+    1.0,
+    1.0,
+    0.118,
+    0.024,
+    0.83,
+    1.0,
+    0.612,
+    0.604,
+    0.525,
+    0.212,
+    0.04,
+    0.006,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.239,
+    0.787,
+    0.9,
+    1.0,
+    0.967,
+    0.846,
+    0.857,
+    0.781,
+    1.0,
+    1.0,
+    0.479,
+    0.014,
+    0.007,
+    0.095,
+    0.634,
+    1.0,
+    1.0,
+    1.0,
+    0.588,
+    0.684,
+    1.0,
+    1.0,
+    0.715,
+    0.136,
+    0.087,
+    0.617,
+    1.0,
+    0.636,
+    0.77,
+    0.593,
+    0.099,
+    0.015,
+    0.936,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.462,
+    0.022,
+    0.626,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.724,
+    0.125,
+    0.035,
+    0.012,
+    0.005,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.109,
+    1.0,
+    1.0,
+    0.713,
+    0.669,
+    0.41,
+    0.047,
+    1.0,
+    1.0,
+    0.06,
+    0.208,
+    1.0,
+    1.0,
+    0.114,
+    0.036,
+    0.017,
+    0.617,
+    1.0,
+    0.214,
+    0.031,
+    0.558,
+    1.0,
+    0.225,
+    0.016,
+    0.124,
+    0.688,
+    1.0,
+    1.0,
+    0.94,
+    0.111,
+    0.048,
+    0.567,
+    1.0,
+    1.0,
+    0.863,
+    0.877,
+    0.925,
+    0.819,
+    0.767,
+    1.0,
+    1.0,
+    1.0,
+    0.882,
+    1.0,
+    0.883,
+    0.731,
+    1.0,
+    1.0,
+    0.262,
+    0.027,
+    0.014,
+    0.111,
+    0.7,
+    1.0,
+    1.0,
+    0.811,
+    0.371,
+    0.362,
+    0.069,
+    1.0,
+    1.0,
+    1.0,
+    0.791,
+    0.415,
+    0.05,
+    0.016,
+    0.005,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.595,
+    0.908,
+    0.677,
+    0.995,
+    1.0,
+    1.0,
+    1.0,
+    0.376,
+    0.03,
+    0.022,
+    0.24,
+    0.248,
+    1.0,
+    1.0,
+    1.0,
+    0.875,
+    0.543,
+    0.23,
+    0.694,
+    1.0,
+    1.0,
+    0.043,
+    0.252,
+    0.425,
+    1.0,
+    0.745,
+    1.0,
+    1.0,
+    0.583,
+    0.012,
+    0.138,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.902,
+    0.251,
+    0.734,
+    1.0,
+    1.0,
+    0.997,
+    1.0,
+    0.869,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.86,
+    0.118,
+    0.003,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.0,
+    0.07,
+    0.883,
+    0.947,
+    0.893,
+    0.796,
+    0.189,
+    0.073,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.88,
+    0.829,
+    0.379,
+    0.905,
+    1.0,
+    0.845,
+    0.773,
+    0.615,
+    0.597,
+    0.844,
+    1.0,
+    1.0,
+    1.0,
+    0.252,
+    0.01,
+    0.973,
+    1.0,
+    0.922,
+    1.0,
+    0.616,
+    0.552,
+    1.0,
+    0.605,
+    0.036,
+    0.015,
+    0.008,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.597,
+    0.952,
+    1.0,
+    0.904,
+    0.166,
+    0.037,
+    0.394,
+    0.969,
+    0.867,
+    1.0,
+    0.15,
+    0.579,
+    1.0,
+    0.762,
+    0.68,
+    0.84,
+    0.989,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.794,
+    0.41,
+    0.151,
+    0.199,
+    1.0,
+    0.571,
+    0.592,
+    1.0,
+    0.534,
+    0.699,
+    0.885,
+    0.477,
+    1.0,
+    1.0,
+    0.911,
+    0.941,
+    0.674,
+    0.352,
+    0.98,
+    1.0,
+    1.0,
+    0.618,
+    0.432,
+    0.202,
+    1.0,
+    1.0,
+    1.0,
+    0.515,
+    0.02,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.037,
+    0.24,
+    1.0,
+    0.387,
+    0.069,
+    0.024,
+    0.112,
+    1.0,
+    0.795,
+    0.014,
+    0.001,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0,
+    0.0,
+    0.106,
+    1.0,
+    1.0,
+    1.0,
+    0.399,
+    0.139,
+    0.356,
+    1.0,
+    1.0,
+    1.0,
+    0.636,
+    0.06,
+    0.183,
+    1.0,
+    1.0,
+    1.0,
+    0.928,
+    0.08,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.731,
+    0.498,
+    0.268,
+    0.054,
+    0.006,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.001,
+    0.623,
+    0.96,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.981,
+    0.602,
+    0.411,
+    0.377,
+    0.41,
+    1.0,
+    0.943,
+    0.678,
+    0.428,
+    0.049,
+    0.315,
+    1.0,
+    1.0,
+    0.23,
+    0.08,
+    0.506,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.812,
+    0.536,
+    0.189,
+    0.03,
+    0.012,
+    0.003,
+    0.001,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.026,
+    0.151,
+    0.255,
+    1.0,
+    0.891,
+    0.327,
+    0.358,
+    0.412,
+    0.898,
+    1.0,
+    1.0,
+    1.0,
+    0.302,
+    0.01,
+    1.0,
+    1.0,
+    0.949,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.826,
+    0.311,
+    0.011,
+    0.007,
+    0.003,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.088,
+    1.0,
+    0.886,
+    0.617,
+    0.596,
+    0.344,
+    0.158,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.903,
+    0.156,
+    0.055,
+    0.015,
+    0.093,
+    1.0,
+    1.0,
+    1.0,
+    0.93,
+    0.702,
+    1.0,
+    0.228,
+    0.038,
+    0.247,
+    0.74,
+    1.0,
+    1.0,
+    1.0,
+    0.85,
+    0.399,
+    0.149,
+    0.18,
+    0.97,
+    0.459,
+    0.051,
+    0.074,
+    0.878,
+    1.0,
+    0.767,
+    0.696,
+    0.649,
+    0.237,
+    0.04,
+    0.008,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.044,
+    0.188,
+    1.0,
+    1.0,
+    1.0,
+    0.383,
+    0.192,
+    1.0,
+    0.938,
+    0.303,
+    0.482,
+    1.0,
+    0.931,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.969,
+    0.456,
+    0.066,
+    0.028,
+    0.012,
+    0.006,
+    0.003,
+    0.002,
+    0.002,
+    0.003,
+    0.381,
+    1.0,
+    1.0,
+    0.458,
+    1.0,
+    1.0,
+    1.0,
+    0.831,
+    0.948,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.82,
+    0.739,
+    0.777,
+    0.845,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.764,
+    0.013,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0,
+    0.637,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.264,
+    1.0,
+    1.0,
+    0.669,
+    0.479,
+    0.213,
+    0.13,
+    1.0,
+    1.0,
+    1.0,
+    0.858,
+    0.807,
+    0.73,
+    0.454,
+    0.167,
+    0.976,
+    1.0,
+    0.519,
+    0.961,
+    1.0,
+    1.0,
+    1.0,
+    0.968,
+    1.0,
+    1.0,
+    0.793,
+    0.636,
+    0.464,
+    0.083,
+    0.011,
+    0.004,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.03,
+    0.712,
+    1.0,
+    1.0,
+    0.395,
+    0.533,
+    1.0,
+    0.851,
+    1.0,
+    1.0,
+    0.928,
+    1.0,
+    1.0,
+    0.073,
+    0.036,
+    0.483,
+    0.711,
+    1.0,
+    1.0,
+    1.0,
+    0.721,
+    0.464,
+    0.156,
+    0.012,
+    0.005,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.003,
+    0.54,
+    1.0,
+    1.0,
+    0.433,
+    1.0,
+    1.0,
+    1.0,
+    0.764,
+    0.389,
+    0.193,
+    0.18,
+    0.781,
+    0.99,
+    0.826,
+    0.955,
+    0.93,
+    0.989,
+    1.0,
+    1.0,
+    0.978,
+    0.872,
+    0.547,
+    0.198,
+    0.817,
+    1.0,
+    1.0,
+    0.769,
+    0.999,
+    1.0,
+    1.0,
+    1.0,
+    0.782,
+    1.0,
+    1.0,
+    1.0,
+    0.721,
+    0.439,
+    0.064,
+    0.007,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.252,
+    0.823,
+    1.0,
+    1.0,
+    1.0,
+    0.931,
+    0.633,
+    0.092,
+    0.119,
+    0.123,
+    1.0,
+    1.0,
+    0.33,
+    0.038,
+    0.132,
+    0.909,
+    0.743,
+    0.743,
+    0.671,
+    0.99,
+    1.0,
+    1.0,
+    0.896,
+    0.293,
+    0.895,
+    0.984,
+    0.546,
+    0.718,
+    1.0,
+    0.406,
+    1.0,
+    1.0,
+    1.0,
+    0.962,
+    0.653,
+    0.156,
+    0.042,
+    0.018,
+    0.005,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.139,
+    0.797,
+    1.0,
+    0.767,
+    0.559,
+    0.332,
+    0.179,
+    0.031,
+    0.061,
+    0.358,
+    1.0,
+    0.759,
+    1.0,
+    1.0,
+    1.0,
+    0.403,
+    0.005,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.238,
+    1.0,
+    1.0,
+    0.956,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.24,
+    0.019,
+    0.006,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.001,
+    0.014,
+    1.0,
+    1.0,
+    0.962,
+    0.906,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.958,
+    0.057,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.017,
+    0.376,
+    0.963,
+    1.0,
+    1.0,
+    0.475,
+    0.753,
+    1.0,
+    1.0,
+    0.658,
+    0.332,
+    0.045,
+    0.016,
+    0.005,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.385,
+    0.922,
+    1.0,
+    0.606,
+    0.232,
+    0.243,
+    0.563,
+    0.912,
+    0.658,
+    0.517,
+    0.107,
+    0.028,
+    0.878,
+    1.0,
+    1.0,
+    0.621,
+    0.358,
+    0.103,
+    0.312,
+    1.0,
+    1.0,
+    1.0,
+    0.865,
+    0.026,
+    0.201,
+    0.841,
+    1.0,
+    1.0,
+    0.761,
+    0.178,
+    0.094,
+    1.0,
+    0.724,
+    0.757,
+    0.974,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.354,
+    1.0,
+    1.0,
+    0.909,
+    0.163,
+    0.04,
+    0.738,
+    1.0,
+    1.0,
+    0.862,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.908,
+    0.831,
+    0.374,
+    1.0,
+    1.0,
+    0.378,
+    0.057,
+    0.064,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.434,
+    0.829,
+    1.0,
+    1.0,
+    0.817,
+    0.818,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.398,
+    0.029,
+    0.014,
+    0.005,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.035,
+    0.163,
+    0.982,
+    1.0,
+    1.0,
+    0.995,
+    1.0,
+    1.0,
+    1.0,
+    0.506,
+    0.376,
+    0.281,
+    1.0,
+    1.0,
+    1.0,
+    0.971,
+    0.306,
+    0.059,
+    0.025,
+    0.008,
+    0.003,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.374,
+    0.764,
+    1.0,
+    1.0,
+    1.0,
+    0.923,
+    0.041,
+    0.017,
+    0.084,
+    0.63,
+    1.0,
+    1.0,
+    0.811,
+    0.409,
+    0.32,
+    0.086,
+    0.301,
+    1.0,
+    1.0,
+    0.818,
+    0.97,
+    0.821,
+    0.304,
+    0.189,
+    0.787,
+    1.0,
+    1.0,
+    0.82,
+    0.319,
+    0.017,
+    0.438,
+    1.0,
+    0.887,
+    0.996,
+    1.0,
+    0.875,
+    0.05,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.681,
+    1.0,
+    1.0,
+    0.993,
+    0.779,
+    0.347,
+    0.14,
+    0.518,
+    0.586,
+    0.718,
+    1.0,
+    0.383,
+    0.363,
+    0.991,
+    0.764,
+    0.523,
+    0.513,
+    0.682,
+    0.992,
+    0.713,
+    0.068,
+    0.01,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.026,
+    0.647,
+    1.0,
+    0.604,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.141,
+    0.058,
+    0.28,
+    0.617,
+    0.637,
+    0.658,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.461,
+    0.041,
+    0.088,
+    0.98,
+    0.87,
+    0.54,
+    0.769,
+    0.697,
+    0.043,
+    0.823,
+    1.0,
+    0.738,
+    0.698,
+    0.683,
+    0.423,
+    0.391,
+    1.0,
+    0.848,
+    0.913,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.883,
+    0.12,
+    0.122,
+    0.139,
+    1.0,
+    1.0,
+    0.421,
+    0.016,
+    0.846,
+    1.0,
+    1.0,
+    1.0,
+    0.845,
+    0.494,
+    0.088,
+    0.039,
+    0.018,
+    0.007,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

@@ -7,6 +7,8 @@
   "scripts": {
     "studio": "remotion studio src/remotion/index.ts",
     "render:remotion": "remotion render src/remotion/index.ts Showcase out/showcase-remotion.mp4",
+    "render:army81": "bash scripts/render-army81.sh",
+    "stills:army81": "node scripts/render-stills.mjs",
     "hyperframes:preview": "hyperframes preview src/hyperframes",
     "hyperframes:render": "hyperframes render src/hyperframes --output out/showcase-hyperframes.mp4",
     "huashu": "om",
