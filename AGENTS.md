@@ -7,6 +7,7 @@ This repository integrates 16 open-source repositories for AI-agent video produc
 All project skills live in `.agents/skills/` and are symlinked/installed into `.claude/skills/`:
 
 - **Video & Motion Generation**:
+  - `ricks-clips-2d-studio` (custom built-in skill) — 100% code-driven Rick's Clips 2D Shorts studio covering Thumbnail (16:9 & 9:16), Hook, Visuals, Video/Animation, Effects, Audio (TTS + procedural BGM/SFX), and Kinetic Subtitles
   - `huashu-motion` (`alchaincyf/huashu-motion`) — launch films & synthesized soundtracks (`npx om`)
   - `anything2explainer` (`Vincentwei1021/anything2explainer`) — narrated explainer videos in Remotion
   - `onetake` (`feitangyuan/onetake`) — continuous one-take camera HTML motion films

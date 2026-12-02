@@ -36,12 +36,25 @@ Lệnh này sẽ:
 3. Tạo môi trường Python `.venv` với `edge-tts==7.2.8`, `numpy`, `pillow`, `scipy`, `mcp-for-blender`.
 4. Chạy `scripts/doctor.sh` để xác nhận đủ 16/16 công cụ.
 
+## Skill tùy chỉnh: `ricks-clips-2d-studio` (7 thành phần 100% bằng code)
+
+Skill đầy đủ nằm tại [`.agents/skills/ricks-clips-2d-studio/`](.agents/skills/ricks-clips-2d-studio/SKILL.md) (đã symlink sẵn sang `.claude/skills/ricks-clips-2d-studio`), tự động hóa toàn bộ quy trình làm video hoạt hình 2D phong cách **Rick's Clips**:
+1. **Thumbnail** (`1280×720` 16:9 & `1080×1920` 9:16)
+2. **Hook & Kịch bản** (công thức nghịch lý 6 nhịp)
+3. **Hình ảnh 2D** (nhân vật đầu hạt đậu viền mực tím, 4 bảng ánh sáng, bối cảnh 3 lớp parallax)
+4. **Video & Hoạt ảnh** (Remotion `1080×1920 @ 30fps`, `smootherstep` camera glide, stop-frame QA, FFmpeg `yuv420p + faststart`)
+5. **Hiệu ứng** (`ShockLines`, `ComicBadge`, `StarburstCallout`, `StampSlam`, `ConfettiRain`, impact shake)
+6. **Âm thanh** (TTS `edge-tts` mốc từng từ + nhạc nền pizzicato/hành quân + SFX tự tổng hợp bằng `numpy`/`scipy` + sidechain ducking)
+7. **Phụ đề** (word-by-word kinetic Shorts captions phông `Be Vietnam Pro Black`)
+
 ## Các lệnh thường dùng
 
 ```bash
 npm run doctor              # Kiểm tra trạng thái cả 16 repo
 npm run typecheck           # Kiểm tra TypeScript (Remotion)
 npm run studio              # Mở Remotion Studio
+npm run render:army81       # Xuất trọn bộ video mẫu Rick's Clips 2D (1080x1920 @ 30fps)
+npm run stills:army81       # Xuất 9 ảnh kiểm duyệt (stop-frame QA)
 npm run render:remotion     # Xuất video mẫu Remotion -> out/showcase-remotion.mp4
 npm run hyperframes:preview # Xem trước video HyperFrames
 npm run hyperframes:render  # Xuất video mẫu HyperFrames -> out/showcase-hyperframes.mp4

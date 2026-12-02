@@ -1,0 +1,48 @@
+{
+  "slug": "ricks-clips-army81",
+  "title": "Đội Quân 80 Người Trở Về 81",
+  "voice": "vi-VN-NamMinhNeural",
+  "bpm": 116,
+  "hardCutScenes": ["blueshift"],
+  "endChime": true,
+  "soloWords": ["80", "81", "1866", "liechtenstein", "mốt"],
+  "alertWords": ["81", "81.", "mốt?!", "mốt", "đại", "bác,", "bác", "phục", "kích,", "giải", "tán", "vĩnh", "viễn."],
+  "sceneMoods": {
+    "hook": "march",
+    "setting": "snare_march",
+    "dread": "dread",
+    "blueshift": "sparse",
+    "picnic": "cheerful",
+    "counting": "snare_march",
+    "reveal": "march",
+    "finale": "march"
+  },
+  "segments": [
+    { "id": "hook_a", "scene": "hook", "text": "Năm 1866, một đội quân 80 người ra trận,", "rate": "+12%", "pitch": "+2Hz", "pauseAfter": 0.22 },
+    { "id": "hook_b", "scene": "hook", "text": "nhưng lúc về lại thành 81 người.", "rate": "+10%", "pitch": "+3Hz", "pauseAfter": 0.35 },
+    { "id": "setting_a", "scene": "setting", "text": "Chuyện có thật ở quốc gia tí hon Liechtenstein.", "rate": "+12%", "pitch": "+1Hz", "pauseAfter": 0.22 },
+    { "id": "setting_b", "scene": "setting", "text": "Cả nước gom hết đúng 80 anh lính, hành quân lên đèo núi canh giặc.", "rate": "+13%", "pitch": "+1Hz", "pauseAfter": 0.30 },
+    { "id": "dread_a", "scene": "dread", "text": "Ai cũng tưởng họ sẽ đụng độ đại bác, phục kích, một đi không trở lại.", "rate": "+11%", "pitch": "-1Hz", "pauseAfter": 0.36 },
+    { "id": "twist_intro", "scene": "blueshift", "text": "Nhưng sự thật là...", "rate": "+2%", "pitch": "-2Hz", "pauseAfter": 0.32 },
+    { "id": "blueshift_body", "scene": "blueshift", "text": "suốt sáu tuần liền, chẳng có lấy một tên địch nào xuất hiện.", "rate": "+11%", "pitch": "+0Hz", "pauseAfter": 0.24 },
+    { "id": "picnic_a", "scene": "picnic", "text": "Thay vì bắn nhau, cả đội ngồi ngắm núi, uống rượu vang và đánh bài.", "rate": "+11%", "pitch": "+2Hz", "pauseAfter": 0.34 },
+    { "id": "homecoming_a", "scene": "counting", "text": "Hòa bình lập lại, cả đội diễu hành về lâu đài.", "rate": "+12%", "pitch": "+2Hz", "pauseAfter": 0.24 },
+    { "id": "counting_a", "scene": "counting", "text": "Nhưng khi chỉ huy điểm danh: bảy chín, tám mươi...", "rate": "+8%", "pitch": "+1Hz", "pauseAfter": 0.26 },
+    { "id": "counting_b", "scene": "counting", "text": "tám mốt?!", "rate": "+0%", "pitch": "+6Hz", "pauseAfter": 0.45 },
+    { "id": "reveal_a", "scene": "reveal", "text": "Hóa ra, một sĩ quan Áo thấy cả nhóm vui quá nên đi ké về luôn!", "rate": "+11%", "pitch": "+2Hz", "pauseAfter": 0.34 },
+    { "id": "finale_a", "scene": "finale", "text": "Hai năm sau, Liechtenstein giải tán quân đội vĩnh viễn.", "rate": "+11%", "pitch": "+1Hz", "pauseAfter": 0.24 },
+    { "id": "finale_b", "scene": "finale", "text": "Đúng là thắng mà chẳng cần bắn một phát nào!", "rate": "+10%", "pitch": "+3Hz", "pauseAfter": 0.70 }
+  ],
+  "cues": [
+    { "name": "t80Hook", "word": "80", "segmentId": "hook_a", "sfx": ["pop"] },
+    { "name": "t81Hook", "word": "81", "segmentId": "hook_b", "sfx": ["pop_high", "record_scratch"] },
+    { "name": "tCannon", "word": "đại", "segmentId": "dread_a", "sfx": ["cannon"] },
+    { "name": "tBlueShift", "scene": "blueshift", "offset": 0, "sfx": ["record_scratch"], "silenceMusic": true, "silenceDuration": 1.15 },
+    { "name": "tWine", "word": "rượu", "segmentId": "picnic_a", "sfx": ["glass_clink"] },
+    { "name": "t79", "word": "bảy", "segmentId": "counting_a", "sfx": ["pop"] },
+    { "name": "t80Count", "word": "tám", "segmentId": "counting_a", "sfx": ["pop"] },
+    { "name": "t81Boom", "word": "tám", "segmentId": "counting_b", "sfx": ["vine_boom", "record_scratch"], "silenceMusic": true, "silenceDuration": 0.95 },
+    { "name": "tAustrian", "word": "Áo", "segmentId": "reveal_a", "sfx": ["pop_high"] },
+    { "name": "tStamp", "word": "giải", "segmentId": "finale_a", "sfx": ["stamp_slam"] }
+  ]
+}
