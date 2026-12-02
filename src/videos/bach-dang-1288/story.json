@@ -1,0 +1,151 @@
+{
+  "slug": "bach-dang-1288",
+  "channel": "Sử Việt 60 Giây",
+  "title": "Bãi cọc ngầm đã nhấn chìm hạm đội Nguyên Mông",
+  "sources": [
+    "Đại Việt sử ký toàn thư",
+    "Sách giáo khoa Lịch sử Việt Nam",
+    "Viện Sử học Việt Nam — Chiến thắng Bạch Đằng năm 1288"
+  ],
+  "voice": "vi-VN-NamMinhNeural",
+  "bpm": 108,
+  "hardCutScenes": ["stakes_lowtide"],
+  "endChime": true,
+  "soloWords": ["1288", "bẫy", "bạch", "đằng", "sắt", "rút", "mạnh!", "thủng", "nhi.", "nước."],
+  "alertWords": [
+    "1288,", "1288", "bẫy", "nước.", "xâm", "lược", "thứ", "ba,",
+    "cọc", "sắt", "nhọn,", "tử", "thần", "rút", "mạnh!", "mắc", "cạn,",
+    "đâm", "thủng", "đáy!", "thiêu", "rụi", "bắt", "sống", "ô", "mã", "nhi."
+  ],
+  "sceneMoods": {
+    "hook": "heroic_tense",
+    "invasion": "war_drums",
+    "stakes_lowtide": "stealth_night",
+    "hightide_hidden": "calm_water",
+    "lure_ambush": "chase_drums",
+    "climax_capture": "battle_climax",
+    "finale_loop": "heroic_cadence"
+  },
+  "segments": [
+    {
+      "id": "hook_a",
+      "scene": "hook",
+      "text": "Năm 1288, cả hạm đội đang thắng thế...",
+      "rate": "+10%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "hook_b",
+      "scene": "hook",
+      "text": "tự lao vào một cái bẫy nằm dưới mặt nước.",
+      "rate": "+9%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.36
+    },
+    {
+      "id": "inv_a",
+      "scene": "invasion",
+      "text": "Sử Việt 60 Giây. Quân Nguyên Mông ồ ạt xâm lược Đại Việt lần thứ ba, kéo theo hàng trăm chiến thuyền khổng lồ.",
+      "rate": "+12%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "inv_b",
+      "scene": "invasion",
+      "text": "Trước thế giặc mạnh, Trần Hưng Đạo chọn sông Bạch Đằng làm nơi quyết chiến.",
+      "rate": "+11%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34
+    },
+    {
+      "id": "stake_intro",
+      "scene": "stakes_lowtide",
+      "text": "Bí mật nằm ở con nước.",
+      "rate": "+4%",
+      "pitch": "-2Hz",
+      "pauseAfter": 0.30
+    },
+    {
+      "id": "stake_a",
+      "scene": "stakes_lowtide",
+      "text": "Khi thủy triều rút cạn, quân Việt âm thầm đóng hàng nghìn cọc gỗ đầu bịt sắt nhọn xuống lòng sông.",
+      "rate": "+11%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "tide_a",
+      "scene": "hightide_hidden",
+      "text": "Rồi họ kiên nhẫn chờ thủy triều dâng lên.",
+      "rate": "+10%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "tide_b",
+      "scene": "hightide_hidden",
+      "text": "Chỉ vài giờ sau, mặt sông phẳng lặng che kín hoàn toàn bãi cọc tử thần bên dưới.",
+      "rate": "+11%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34
+    },
+    {
+      "id": "lure_a",
+      "scene": "lure_ambush",
+      "text": "Đúng lúc triều lên, thuyền nhẹ quân Việt ra nhử địch tiến sâu vào lòng sông.",
+      "rate": "+12%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "ebb_a",
+      "scene": "lure_ambush",
+      "text": "Đột ngột, thủy triều rút mạnh!",
+      "rate": "+6%",
+      "pitch": "+4Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "id": "battle_a",
+      "scene": "climax_capture",
+      "text": "Chiến thuyền lớn của địch mắc cọc, bị đâm thủng đáy! Quân Việt đồng loạt tấn công, phá hủy chiến thuyền, bắt sống tướng Ô Mã Nhi.",
+      "rate": "+12%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.42
+    },
+    {
+      "id": "end_a",
+      "scene": "finale_loop",
+      "text": "Họ không thắng bằng sức mạnh, mà bằng việc hiểu con nước.",
+      "rate": "+7%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "id": "end_b",
+      "scene": "finale_loop",
+      "text": "Và cái bẫy ấy... nằm dưới mặt nước.",
+      "rate": "+4%",
+      "pitch": "-1Hz",
+      "pauseAfter": 0.65
+    }
+  ],
+  "cues": [
+    { "name": "tHookTrap", "word": "bẫy", "segmentId": "hook_b", "sfx": ["vine_boom", "water_splash"] },
+    { "name": "tInvasionMap", "word": "Nguyên", "segmentId": "inv_a", "sfx": ["war_drum"] },
+    { "name": "tTranHungDao", "word": "Trần", "segmentId": "inv_b", "sfx": ["pop"] },
+    { "name": "tStealthCut", "scene": "stakes_lowtide", "offset": 0, "sfx": ["record_scratch"], "silenceMusic": true, "silenceDuration": 1.15 },
+    { "name": "tHammer1", "word": "đóng", "segmentId": "stake_a", "sfx": ["wood_hammer"] },
+    { "name": "tHammer2", "word": "gỗ", "segmentId": "stake_a", "sfx": ["wood_hammer"] },
+    { "name": "tHammer3", "word": "sắt", "segmentId": "stake_a", "sfx": ["wood_hammer"] },
+    { "name": "tTideRise", "word": "dâng", "segmentId": "tide_a", "sfx": ["water_surge"] },
+    { "name": "tLure", "word": "nhử", "segmentId": "lure_a", "sfx": ["war_drum"] },
+    { "name": "tEbbDrop", "word": "rút", "segmentId": "ebb_a", "sfx": ["vine_boom", "water_surge"], "silenceMusic": true, "silenceDuration": 0.85 },
+    { "name": "tHullCrack", "word": "thủng", "segmentId": "battle_a", "sfx": ["wood_crack", "water_splash"] },
+    { "name": "tFireArrows", "word": "tấn", "segmentId": "battle_a", "sfx": ["arrow_volley", "war_drum"] },
+    { "name": "tCapture", "word": "bắt", "segmentId": "battle_a", "sfx": ["stamp_slam", "pop_high"] },
+    { "name": "tFinalLoop", "word": "bẫy", "segmentId": "end_b", "sfx": ["water_splash"] }
+  ]
+}

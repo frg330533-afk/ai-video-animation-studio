@@ -8,6 +8,7 @@
     "studio": "remotion studio src/remotion/index.ts",
     "render:remotion": "remotion render src/remotion/index.ts Showcase out/showcase-remotion.mp4",
     "render:army81": "bash scripts/render-army81.sh",
+    "render:bach-dang": "bash .agents/skills/ricks-clips-2d-studio/scripts/render_final.sh BachDang1288 out/bach-dang-1288/bach-dang-1288.mp4",
     "stills:army81": "node scripts/render-stills.mjs",
     "hyperframes:preview": "hyperframes preview src/hyperframes",
     "hyperframes:render": "hyperframes render src/hyperframes --output out/showcase-hyperframes.mp4",

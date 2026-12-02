@@ -7,6 +7,12 @@ import {
   RicksClipsArmy81,
 } from '../videos/ricks-clips-army81/RicksClipsArmy81';
 import { RicksClipsThumbnail } from '../videos/ricks-clips-army81/components/Thumbnail';
+import {
+  BACH_DANG_FPS,
+  BACH_DANG_TOTAL_FRAMES,
+  BachDang1288,
+} from '../videos/bach-dang-1288/BachDang1288';
+import { BachDangThumbnail } from '../videos/bach-dang-1288/components/BachDangThumbnail';
 import '../videos/ricks-clips-army81/styles.css';
 
 export const RemotionRoot: React.FC = () => {
@@ -71,6 +77,32 @@ export const RemotionRoot: React.FC = () => {
           sidekickProp: 'wave',
           pointerLabel: '+1 AI ĐÂY?!',
         }}
+      />
+      <Composition
+        id="BachDang1288"
+        component={BachDang1288}
+        durationInFrames={BACH_DANG_TOTAL_FRAMES}
+        fps={BACH_DANG_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BachDangThumb16x9"
+        component={BachDangThumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1280}
+        height={720}
+        defaultProps={{ variant: '16x9' }}
+      />
+      <Composition
+        id="BachDangThumb9x16"
+        component={BachDangThumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ variant: '9x16' }}
       />
     </>
   );
